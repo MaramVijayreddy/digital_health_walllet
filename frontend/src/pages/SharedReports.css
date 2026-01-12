@@ -1,0 +1,20 @@
+.shared-reports-page {
+  padding: 20px 0;
+}
+
+.shared-reports-page h1 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.page-description {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.reports-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+

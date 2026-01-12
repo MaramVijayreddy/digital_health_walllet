@@ -1,0 +1,61 @@
+.vitals-page {
+  padding: 20px 0;
+}
+
+.chart-card {
+  margin-bottom: 30px;
+}
+
+.chart-card h3 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.vitals-list {
+  margin-top: 30px;
+}
+
+.vitals-list h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.vitals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.vital-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.vital-card h4 {
+  color: #007bff;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.vital-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.vital-date {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.vital-notes {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
